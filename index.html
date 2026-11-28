@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahla Shah, MBBS - Medical Doctor and Radiodiagnostics Professional | Clinical Care, Documentation and Healthcare Workflows</title>
+    <meta name="description" content="Shahla Shah, MBBS — Medical Doctor with a postgraduate diploma in radiodiagnostics, based in Helsinki, Finland. MRI, ultrasound and X-ray diagnostics, COVID-19 critical care, medical documentation, healthcare administration and healthcare AI workflows.">
+    <meta name="author" content="Shahla Shah">
+    <meta property="og:title" content="Shahla Shah, MBBS — Medical Doctor and Radiodiagnostics Professional">
+    <meta property="og:description" content="Connecting clinical experience, accurate documentation and well-run healthcare workflows.">
+    <meta property="og:type" content="profile">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%23123c45'/%3E%3Ctext%20x='50%25'%20y='50%25'%20dy='.35em'%20text-anchor='middle'%20font-family='Segoe%20UI,Arial,sans-serif'%20font-size='30'%20font-weight='700'%20fill='%23ffffff'%3ESS%3C/text%3E%3C/svg%3E">
+    <style>
+        :root {
+            --ink: #1f2933;
+            --muted: #5d6b78;
+            --soft: #f5f7fa;
+            --panel: #ffffff;
+            --line: #d9e2ec;
+            --navy: #123c45;
+            --blue: #23708a;
+            --teal: #1f8075;
+            --gold: #b7791f;
+            --green: #2f855a;
+            --shadow: 0 18px 45px rgba(18, 60, 69, 0.12);
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.55;
+            color: var(--ink);
+            background: #edf4f5;
+        }
+        a { color: var(--blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .page {
+            max-width: 1180px;
+            margin: 32px auto;
+            background: var(--panel);
+            box-shadow: var(--shadow);
+        }
+        .hero {
+            display: grid;
+            grid-template-columns: 188px minmax(0, 1fr);
+            gap: 34px;
+            align-items: center;
+            padding: 44px 48px 36px;
+            color: #ffffff;
+            background: linear-gradient(135deg, var(--navy) 0%, #1d5f68 100%);
+        }
+        .photo-wrap {
+            width: 168px;
+            height: 168px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+            background: #ffffff;
+        }
+        .photo-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            display: block;
+        }
+        .eyebrow {
+            margin: 0 0 8px;
+            color: #cdebec;
+            font-size: 0.86rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        h1 {
+            margin: 0;
+            font-size: clamp(2.1rem, 4vw, 3.25rem);
+            line-height: 1.05;
+            font-weight: 750;
+            letter-spacing: 0;
+        }
+        .role-line {
+            margin: 12px 0 14px;
+            color: #e5f3f4;
+            font-size: 1.18rem;
+            font-weight: 500;
+        }
+        .value-prop {
+            max-width: 850px;
+            margin: 0 0 22px;
+            color: #f3f9f9;
+            font-size: 1.03rem;
+        }
+        .link-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+        .action-link {
+            min-height: 36px;
+            display: inline-flex;
+            align-items: center;
+            border-radius: 6px;
+            font-size: 0.92rem;
+            white-space: nowrap;
+        }
+        .contact-line {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 0;
+            margin-top: 16px;
+            color: #d1e8ea;
+            font-size: 0.96rem;
+        }
+        .contact-line > * + * {
+            margin-left: 14px;
+            padding-left: 14px;
+            border-left: 1px solid rgba(255, 255, 255, 0.28);
+        }
+        .contact-line > * { display: inline-flex; align-items: center; gap: 7px; }
+        .contact-line svg { width: 15px; height: 15px; flex: none; opacity: 0.85; }
+        .contact-line a {
+            color: #ffffff;
+            text-decoration: underline;
+            text-decoration-color: rgba(255, 255, 255, 0.55);
+            text-underline-offset: 3px;
+        }
+        .contact-line a:hover { text-decoration-color: #ffffff; }
+        .action-link {
+            padding: 8px 13px;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            background: rgba(255, 255, 255, 0.1);
+            font-weight: 600;
+        }
+        .action-link.primary { background: #ffffff; color: var(--navy); border-color: #ffffff; }
+        .main { padding: 38px 48px 48px; }
+        .impact-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid var(--line);
+            margin-bottom: 34px;
+            background: #fbfcfd;
+        }
+        .impact-item { padding: 18px 20px; border-right: 1px solid var(--line); }
+        .impact-item:last-child { border-right: 0; }
+        .impact-number {
+            display: block;
+            color: var(--navy);
+            font-size: 1.9rem;
+            line-height: 1.05;
+            font-weight: 780;
+        }
+        .impact-unit {
+            display: inline-block;
+            margin-left: 2px;
+            color: var(--blue);
+            font-size: 0.98rem;
+            font-weight: 650;
+            vertical-align: middle;
+        }
+        .impact-label { display: block; margin-top: 7px; color: var(--muted); font-size: 0.88rem; }
+        .section { margin-bottom: 34px; }
+        .ico {
+            width: 1em;
+            height: 1em;
+            flex: none;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .section-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+        .section-icon {
+            width: 32px;
+            height: 32px;
+            flex: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: var(--navy);
+            color: #ffffff;
+            font-size: 17px;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .section-heading::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+        h2 {
+            margin: 0;
+            color: var(--navy);
+            font-size: 1.22rem;
+            line-height: 1.2;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+        h3 { margin: 0; color: var(--navy); font-size: 1.04rem; }
+        p { margin: 0; }
+        .summary { max-width: 940px; color: #354553; font-size: 1.02rem; }
+        .summary + .summary { margin-top: 12px; }
+        .services-lead { margin-top: 16px; color: #354553; font-size: 1.02rem; font-weight: 600; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px 22px;
+            margin-top: 12px;
+        }
+        .service-item {
+            position: relative;
+            padding-left: 26px;
+            color: #425466;
+            font-size: 0.96rem;
+            line-height: 1.4;
+        }
+        .service-item::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 6px;
+            width: 8px;
+            height: 8px;
+            border-radius: 2px;
+            background: linear-gradient(135deg, var(--blue), var(--teal));
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .project-grid { display: grid; gap: 14px; }
+        .project-card, .education-card, .info-row {
+            border: 1px solid var(--line);
+            background: #ffffff;
+            border-radius: 8px;
+        }
+        .project-card p, .education-card p, .info-value {
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+        .strength-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #ffffff;
+            overflow: hidden;
+        }
+        .strength-card { --accent: var(--teal); padding: 13px 18px 14px; }
+        .strength-card:nth-child(2) { --accent: var(--blue); }
+        .strength-card:nth-child(3) { --accent: var(--gold); }
+        .strength-card:nth-child(4) { --accent: var(--green); }
+        .strength-card:nth-child(odd) { border-right: 1px solid var(--line); }
+        .strength-card:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+        .strength-card { display: grid; grid-template-columns: 36px minmax(0, 1fr); column-gap: 12px; align-items: start; }
+        .strength-icon {
+            grid-row: span 2;
+            width: 36px;
+            height: 36px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2px;
+            border-radius: 50%;
+            background: color-mix(in srgb, var(--accent) 12%, #ffffff);
+            color: var(--accent);
+            font-size: 18px;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .strength-card h3 { font-size: 0.98rem; margin-bottom: 3px; }
+        .strength-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+        .process {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            margin: 16px 0 6px;
+            padding: 16px 8px 14px;
+            list-style: none;
+            border-radius: 8px;
+            background: #f4f9f9;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .process li { position: relative; padding: 0 8px; text-align: center; }
+        .process li + li::before {
+            content: "";
+            position: absolute;
+            top: 19px;
+            left: calc(-50% + 26px);
+            right: calc(50% + 26px);
+            height: 2px;
+            background: #b7d6d2;
+        }
+        .process li + li::after {
+            content: "";
+            position: absolute;
+            top: 15px;
+            right: calc(50% + 24px);
+            border: 5px solid transparent;
+            border-left: 6px solid #b7d6d2;
+            border-right: 0;
+        }
+        .process-icon {
+            position: relative;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 8px;
+            border: 2px solid var(--teal);
+            border-radius: 50%;
+            background: #ffffff;
+            color: var(--teal);
+            font-size: 18px;
+        }
+        .process strong { display: block; color: var(--navy); font-size: 0.92rem; line-height: 1.3; }
+        .process-desc { display: block; margin-top: 2px; color: var(--muted); font-size: 0.8rem; line-height: 1.35; }
+        .timeline { margin: 0; padding: 0; list-style: none; }
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 150px 22px minmax(0, 1fr);
+            grid-template-areas: "date marker body";
+            column-gap: 14px;
+        }
+        .timeline-date {
+            grid-area: date;
+            padding-top: 13px;
+            color: var(--muted);
+            font-size: 0.88rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+        .timeline-marker { grid-area: marker; position: relative; }
+        .timeline-marker::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 10px;
+            width: 2px;
+            background: var(--line);
+        }
+        .timeline-item:first-child .timeline-marker::before { top: 18px; }
+        .timeline-item:last-child .timeline-marker::before { bottom: auto; height: 18px; }
+        .timeline-marker::after {
+            content: "";
+            position: absolute;
+            top: 12px;
+            left: 4px;
+            width: 14px;
+            height: 14px;
+            box-sizing: border-box;
+            border: 3px solid var(--blue);
+            border-radius: 50%;
+            background: #ffffff;
+        }
+        .timeline-item.current .timeline-marker::after {
+            border-color: var(--teal);
+            background: var(--teal);
+            box-shadow: 0 0 0 4px rgba(31, 128, 117, 0.18);
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .timeline-body { grid-area: body; padding-bottom: 8px; }
+        .timeline-item:last-child .timeline-body { padding-bottom: 0; }
+        .timeline-body .compact-item h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+        .timeline-body .compact-item p.note { margin-top: 3px; color: var(--muted); font-size: 0.9rem; }
+        .badge {
+            padding: 0 8px;
+            border-radius: 999px;
+            background: rgba(31, 128, 117, 0.12);
+            color: var(--teal);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            line-height: 1.7;
+            text-transform: uppercase;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .expertise-grid {
+            display: grid;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #ffffff;
+            overflow: hidden;
+        }
+        .expertise-row {
+            display: grid;
+            grid-template-columns: 220px minmax(0, 1fr);
+            gap: 16px;
+            align-items: center;
+            padding: 10px 18px;
+        }
+        .expertise-row + .expertise-row { border-top: 1px solid var(--line); }
+        .expertise-row:nth-child(even) { background: #fbfcfd; }
+        .expertise-row h3 { font-size: 0.94rem; color: var(--navy); }
+        .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+        .skill-tags li {
+            padding: 2px 10px;
+            border: 1px solid #cfe0e2;
+            border-radius: 999px;
+            background: #f0f7f7;
+            color: #2a4b55;
+            font-size: 0.84rem;
+            line-height: 1.6;
+            white-space: nowrap;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .role-card {
+            padding: 20px 22px;
+            border: 1px solid var(--line);
+            border-left: 5px solid var(--blue);
+            border-radius: 8px;
+            background: #ffffff;
+        }
+        .role-card.advisory { border-left-color: var(--teal); }
+        .role-card.research { border-left-color: var(--gold); }
+        .role-card + .role-card { margin-top: 14px; }
+        .role-top, .compact-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .role-meta, .date { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+        .organization { margin-top: 3px; color: var(--blue); font-size: 0.94rem; }
+        .role-intro { color: #425466; font-size: 0.96rem; }
+        ul.clean-list { margin: 12px 0 0; padding-left: 20px; }
+        ul.clean-list li { margin: 7px 0; color: #425466; }
+        .compact-list { display: grid; gap: 8px; margin-top: 14px; }
+        .compact-item {
+            padding: 10px 14px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #fbfcfd;
+        }
+        .compact-item h3 { font-size: 0.98rem; }
+        .compact-item .organization { margin-top: 2px; font-size: 0.9rem; }
+        .project-grid { grid-template-columns: repeat(2, 1fr); }
+        .project-card { padding: 18px; border-left: 4px solid var(--green); }
+        .project-card:nth-child(2), .project-card:nth-child(4) { border-left-color: var(--teal); }
+        .project-card:nth-child(3), .project-card:nth-child(5) { border-left-color: var(--gold); }
+        .project-card .role-top { margin-bottom: 0; }
+        .project-desc { margin-top: 8px; color: #425466 !important; font-size: 0.94rem; }
+        .two-column { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 20px; }
+        .education-stack { display: grid; gap: 12px; }
+        .info-grid { display: grid; gap: 6px; }
+        .education-card { padding: 16px; border-left: 4px solid var(--teal); }
+        .education-card p + p { margin-top: 2px; }
+        .project-card h3 a,
+        .education-card h3 a {
+            color: var(--blue);
+            text-decoration: underline;
+            text-decoration-color: rgba(35, 112, 138, 0.4);
+            text-underline-offset: 2px;
+        }
+        .info-row { display: grid; grid-template-columns: 145px minmax(0, 1fr); gap: 14px; padding: 9px 14px; background: #fbfcfd; font-size: 0.92rem; }
+        .info-label { color: var(--navy); font-weight: 700; }
+        .footer-note { margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+        @media (max-width: 900px) {
+            .page { margin: 0; }
+            .hero, .main { padding-left: 26px; padding-right: 26px; }
+            .hero { grid-template-columns: 1fr; gap: 24px; }
+            .photo-wrap { width: 138px; height: 138px; }
+            .impact-strip { grid-template-columns: repeat(2, 1fr); }
+            .impact-item:nth-child(2) { border-right: 0; }
+            .impact-item:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+            .strength-grid, .expertise-grid, .project-grid, .two-column, .services-grid { grid-template-columns: 1fr; }
+            .strength-card:nth-child(odd) { border-right: 0; }
+            .strength-card:not(:last-child) { border-bottom: 1px solid var(--line); }
+            .expertise-row { grid-template-columns: 1fr; gap: 6px; }
+            .timeline-item { grid-template-columns: 22px minmax(0, 1fr); grid-template-areas: "marker date" "marker body"; column-gap: 12px; }
+            .timeline-date { padding-top: 6px; text-align: left; }
+            .timeline-marker::after { top: 7px; }
+            .timeline-item:first-child .timeline-marker::before { top: 14px; }
+        }
+        @media (max-width: 760px) {
+            .process { grid-template-columns: 1fr; gap: 12px; padding: 14px 16px; }
+            .process li { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; align-items: center; padding: 0; text-align: left; }
+            .process li + li::before, .process li + li::after { display: none; }
+            .process-icon { grid-row: span 2; margin: 0; }
+        }
+        @media (max-width: 620px) {
+            .hero, .main { padding-left: 18px; padding-right: 18px; }
+            .impact-strip { grid-template-columns: 1fr; }
+            .impact-item { border-right: 0; border-bottom: 1px solid var(--line); }
+            .impact-item:last-child { border-bottom: 0; }
+            .action-link { width: 100%; justify-content: center; white-space: normal; text-align: center; }
+            .contact-line { flex-direction: column; align-items: flex-start; gap: 4px 0; }
+            .contact-line > * + * { margin-left: 0; padding-left: 0; border-left: 0; }
+            .role-top, .compact-top { flex-direction: column; gap: 4px; }
+            .role-meta, .date { white-space: normal; }
+            .info-row { grid-template-columns: 1fr; gap: 5px; }
+        }
+        @media print {
+            body { background: #ffffff; }
+            .page { margin: 0; box-shadow: none; }
+            .hero { color: var(--ink); background: #ffffff; border-bottom: 2px solid var(--line); }
+            .eyebrow, .role-line, .value-prop, .contact-line, .action-link { color: var(--ink); }
+            .contact-line a { color: var(--ink); }
+            .contact-line > * + * { border-left-color: var(--line); }
+            .action-link { border-color: var(--line); background: #ffffff; }
+            .section, .role-card, .project-card, .education-card { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <article class="page">
+        <header class="hero">
+            <div class="photo-wrap">
+                <img src="images/photo.png" alt="Portrait of Shahla Shah">
+            </div>
+            <div>
+                <p class="eyebrow">Clinical Medicine | Radiodiagnostics | Medical Documentation | Healthcare Workflows</p>
+                <h1>Shahla Shah, MBBS</h1>
+                <p class="role-line">Medical Doctor and Radiodiagnostics Professional | Healthcare Administration and Support</p>
+                <p class="value-prop">Bringing clinical experience from Pakistan and Finland to patient care, accurate medical documentation, and smooth, well-coordinated healthcare workflows.</p>
+                <div class="contact-line" aria-label="Contact information">
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Helsinki, Finland</span>
+                    <a href="mailto:Shahshahla84@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Shahshahla84@gmail.com</a>
+                    <a href="tel:+358466419544"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+358 46 641 9544</a>
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Qualifications verified by Valvira</span>
+                </div>
+                <nav class="link-row" aria-label="Professional links">
+                    <a href="mailto:Shahshahla84@gmail.com?subject=Job%20opportunity" class="action-link primary">Contact Me</a>
+                    <a href="https://www.linkedin.com/in/dr-shahla-shah-540b77233/" class="action-link" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="#experience" class="action-link">Experience</a>
+                    <a href="#education" class="action-link">Education</a>
+                </nav>
+            </div>
+        </header>
+        <main class="main">
+            <div class="impact-strip" aria-label="Career highlights">
+                <div class="impact-item"><span class="impact-number">13<span class="impact-unit">+ yrs</span></span><span class="impact-label">Experience in healthcare since 2013</span></div>
+                <div class="impact-item"><span class="impact-number">3</span><span class="impact-label">Imaging modalities: MRI, ultrasound and X-ray</span></div>
+                <div class="impact-item"><span class="impact-number">2<span class="impact-unit">+ yrs</span></span><span class="impact-label">Frontline COVID-19 critical care</span></div>
+                <div class="impact-item"><span class="impact-number">4</span><span class="impact-label">Helsinki hospital units worked in</span></div>
+            </div>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><h2>Professional Summary</h2></div>
+                <p class="summary">Medical doctor (MBBS) with a postgraduate diploma in medical radiodiagnostics and more than a decade of experience in patient care, diagnostic imaging, and healthcare administration in Pakistan and Finland. Experienced in MRI, ultrasound, and X-ray diagnostics, and in preparing detailed diagnostic reports. During the COVID-19 pandemic, I worked as a Medical Officer for the Government of Pakistan, treating critically ill patients while keeping patient records complete and compliant and coordinating care between patients, staff, and departments.</p>
+                <p class="summary">Since moving to Helsinki in 2022, I have worked in diagnostic ultrasound at Meilahti Hospital, the Women's Clinic, and the New Children's Hospital, and I currently work as an <em>amanuenssi</em> at Etelän kotisairaala (Helsinki South Home Hospital). My degrees and qualifications are verified by Valvira. I am reliable, precise, and hard-working, learn quickly, and am open to healthcare, administrative, and support roles, part-time or full-time.</p>
+                <p class="services-lead">What I Bring to a Team</p>
+                <div class="services-grid">
+                    <div class="service-item">Patient care, monitoring, and follow-up</div>
+                    <div class="service-item">Assistance with MRI, ultrasound, and X-ray examinations</div>
+                    <div class="service-item">Accurate medical records and EHR documentation</div>
+                    <div class="service-item">Initial and discharge assessments for care episodes</div>
+                    <div class="service-item">Scheduling, patient flow, and department coordination</div>
+                    <div class="service-item">Clear requirements and testing support for healthcare digital and AI tools</div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><h2>Core Areas of Expertise</h2></div>
+                <div class="strength-grid">
+                    <div class="strength-card"><span class="strength-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><h3>Clinical Care and Patient Monitoring</h3><p>Treatment of critically ill patients, patient monitoring, home hospital visits, and care that keeps patients comfortable and safe.</p></div>
+                    <div class="strength-card"><span class="strength-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10" r="3"/></svg></span><h3>Diagnostic Imaging</h3><p>MRI, ultrasound, and X-ray procedures, diagnostic reporting, and assisting with ultrasound examinations in Helsinki hospitals.</p></div>
+                    <div class="strength-card"><span class="strength-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></span><h3>Medical Documentation and Administration</h3><p>Patient records, EHR documentation, regulatory compliance, report generation, data entry, scheduling, and paperwork.</p></div>
+                    <div class="strength-card"><span class="strength-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7M11 18H8a2 2 0 0 1-2-2V9"/></svg></span><h3>Healthcare Workflows and Digital Tools</h3><p>Turning clinical workflows into clear requirements, coordinating user testing, and checking that digital and AI tools fit real clinical work.</p></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h2>Skills &amp; Tools</h2></div>
+                <div class="expertise-grid">
+                    <div class="expertise-row"><h3>Clinical Skills</h3><ul class="skill-tags"><li>Critical care</li><li>Patient monitoring</li><li>Home hospital care</li><li>Initial &amp; discharge assessments</li><li>Diagnostic and therapeutic procedures</li></ul></div>
+                    <div class="expertise-row"><h3>Diagnostic Imaging</h3><ul class="skill-tags"><li>MRI</li><li>Ultrasound</li><li>X-ray</li><li>Diagnostic reporting</li><li>Paediatric ultrasound</li></ul></div>
+                    <div class="expertise-row"><h3>Administration &amp; Support</h3><ul class="skill-tags"><li>Medical records management</li><li>EHR documentation</li><li>Regulatory compliance</li><li>Data entry</li><li>Report generation</li><li>Scheduling &amp; patient flow</li></ul></div>
+                    <div class="expertise-row"><h3>Systems &amp; Software</h3><ul class="skill-tags"><li>Apotti</li><li>RadiAnt DICOM Viewer</li><li>Microsoft Office</li><li>Outlook</li><li>Spreadsheets</li><li>Document editing</li></ul></div>
+                    <div class="expertise-row"><h3>Healthcare Digital &amp; AI</h3><ul class="skill-tags"><li>Workflow mapping</li><li>Stakeholder interviews</li><li>Requirements gathering</li><li>Test case preparation</li><li>User review coordination</li><li>Data protection awareness</li></ul></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><h2>Clinical Practice &amp; Frontline Care</h2></div>
+                <div class="role-card advisory">
+                    <div class="role-top">
+                        <div>
+                            <h3>Medical Officer (COVID-19)</h3>
+                            <p class="organization">Government of Pakistan | Nawabshah, Pakistan</p>
+                        </div>
+                        <div class="role-meta">Jun 2020 - Jul 2022</div>
+                    </div>
+                    <ol class="process" aria-label="Patient care workflow">
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg></span><strong>Schedule</strong><span class="process-desc">Appointments and admissions</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span><strong>Assess</strong><span class="process-desc">Examination and diagnosis</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><strong>Treat &amp; Monitor</strong><span class="process-desc">Seriously ill patients</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></span><strong>Document</strong><span class="process-desc">Complete, compliant records</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></span><strong>Follow Up</strong><span class="process-desc">Visits and coordination</span></li>
+                    </ol>
+                    <ul class="clean-list">
+                        <li>Monitored and treated seriously ill COVID-19 patients throughout the pandemic.</li>
+                        <li>Managed accurate patient records and treatment documentation, making sure they were complete and met regulatory requirements.</li>
+                        <li>Coordinated appointments, scheduling, and follow-up visits.</li>
+                        <li>Acted as the link between patients, medical staff, and departments to keep work running smoothly.</li>
+                    </ul>
+                </div>
+                <div class="role-card">
+                    <div class="role-top">
+                        <div>
+                            <h3>Amanuenssi <span class="badge">Current</span></h3>
+                            <p class="organization">Etelän kotisairaala (South Helsinki Home Hospital) | Helsinki, Finland</p>
+                        </div>
+                        <div class="role-meta">Nov 2026 - Present</div>
+                    </div>
+                    <ul class="clean-list">
+                        <li>Home visits to patients and monitoring of their condition.</li>
+                        <li>Initial assessments at the start of each care episode.</li>
+                        <li>Final assessments when each care episode ends.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10" r="3"/></svg></span><h2>Radiology &amp; Diagnostic Imaging</h2></div>
+                <div class="role-card research">
+                    <div class="role-top">
+                        <div>
+                            <h3>Medical Intern, Radiology Department</h3>
+                            <p class="organization">People's University of Medical &amp; Health Sciences | Nawabshah, Pakistan</p>
+                        </div>
+                        <div class="role-meta">Jul 2019 - Jul 2021</div>
+                    </div>
+                    <ul class="clean-list">
+                        <li>Performed diagnostic imaging procedures using X-ray, MRI, and ultrasound.</li>
+                        <li>Prepared detailed diagnostic reports based on imaging findings.</li>
+                        <li>Supported day-to-day department operations: organizing patient flow and preparing paperwork before and after procedures.</li>
+                    </ul>
+                </div>
+                <p class="services-lead" style="margin-top: 20px;">Diagnostic Ultrasound in Helsinki Hospitals</p>
+                <div class="project-grid" style="margin-top: 12px;">
+                    <div class="project-card">
+                        <div class="role-top">
+                            <div><h3>Amanuenssi</h3><p class="organization">Meilahti Tower Hospital, Helsinki</p></div>
+                            <div class="role-meta">May - Jun 2024</div>
+                        </div>
+                        <p class="project-desc">Assisted with diagnostic ultrasound examinations of patients.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="role-top">
+                            <div><h3>Assistant</h3><p class="organization">Women's Clinic, Helsinki</p></div>
+                            <div class="role-meta">Apr 2024</div>
+                        </div>
+                        <p class="project-desc">Assisted with diagnostic ultrasound examinations of patients.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="role-top">
+                            <div><h3>Assistant</h3><p class="organization">New Children's Hospital, Helsinki</p></div>
+                            <div class="role-meta">Feb 2024</div>
+                        </div>
+                        <p class="project-desc">Assisted with diagnostic ultrasound examinations of paediatric patients.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="role-top">
+                            <div><h3>Intern, Radiology Department</h3><p class="organization">New Children's Hospital, Helsinki</p></div>
+                            <div class="role-meta">Oct - Dec 2023</div>
+                        </div>
+                        <p class="project-desc">Assisted with diagnostic ultrasound examinations of paediatric patients.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><h2>Healthcare Workflows &amp; AI</h2></div>
+                <div class="role-card advisory">
+                    <div class="role-top">
+                        <div>
+                            <h3>Bridging Clinical Work and Healthcare Technology</h3>
+                            <p class="organization">Healthtech workflow requirements and AI evaluation | Helsinki, Finland</p>
+                        </div>
+                        <div class="role-meta">Planned from 2027</div>
+                    </div>
+                    <p class="role-intro">I am preparing to help healthtech companies turn healthcare workflow needs into clear requirements, tested prototypes, and practical decisions about adopting AI. A technical AI expert handles development; my part is the clinical and workflow side.</p>
+                    <ol class="process" aria-label="Healthcare AI engagement process">
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><strong>Listen</strong><span class="process-desc">Stakeholder interviews</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg></span><strong>Map</strong><span class="process-desc">Current workflow and needs</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span><strong>Specify</strong><span class="process-desc">Prioritised requirements</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></svg></span><strong>Test</strong><span class="process-desc">Test cases and user review</span></li>
+                        <li><span class="process-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg></span><strong>Decide</strong><span class="process-desc">Proceed, revise, or stop</span></li>
+                    </ol>
+                    <ul class="clean-list">
+                        <li>Lead discovery interviews with clinical and administrative staff and map current workflows, exceptions, and pain points.</li>
+                        <li>Write prioritised, traceable requirements that developers can build and users can test.</li>
+                        <li>Coordinate evaluation of AI applications: preparing test cases, organising user review, and recording omissions and errors.</li>
+                        <li>Focus on administrative and knowledge-work tasks, with human review of outputs and careful handling of data protection and patient safety.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section" id="experience">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h2>Professional Experience</h2></div>
+                <ol class="timeline">
+                    <li class="timeline-item current"><div class="timeline-date">Nov 2026 - Present</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Amanuenssi <span class="badge">Current</span></h3><p class="organization">Etelän kotisairaala (South Helsinki Home Hospital), Finland</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">May 2024 - Jun 2024</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Amanuenssi</h3><p class="organization">Meilahti Tower Hospital, Helsinki, Finland</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">Apr 2024</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Assistant</h3><p class="organization">Women's Clinic, Helsinki, Finland</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">Feb 2024</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Assistant</h3><p class="organization">New Children's Hospital, Helsinki, Finland</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">Oct 2023 - Dec 2023</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Intern, Radiology Department</h3><p class="organization">New Children's Hospital, Helsinki, Finland</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">Jun 2020 - Jul 2022</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Medical Officer (COVID-19)</h3><p class="organization">Government of Pakistan, Nawabshah, Pakistan</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">Jul 2019 - Jul 2021</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Medical Intern, Radiology Department</h3><p class="organization">People's University of Medical &amp; Health Sciences, Pakistan</p></div></div></li>
+                    <li class="timeline-item"><div class="timeline-date">Sep 2013 - Jun 2019</div><div class="timeline-marker"></div><div class="timeline-body"><div class="compact-item"><h3>Healthcare Assistant &amp; General Practitioner</h3><p class="organization">Various healthcare organizations, Pakistan</p><p class="note">Patient care and support, patient records and documentation, and assisting medical staff with diagnostic and therapeutic procedures.</p></div></div></li>
+                </ol>
+            </section>
+
+            <section class="section two-column" id="education">
+                <div>
+                    <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.5 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg></span><h2>Education</h2></div>
+                    <div class="education-stack">
+                        <div class="education-card"><h3>Postgraduate Diploma in Medical Radiodiagnostics</h3><p>People's University of Medical &amp; Health Sciences, Nawabshah, Pakistan | 2022</p><p>A-level EQF grade. MRI, ultrasound, and X-ray diagnostics and diagnostic reporting.</p></div>
+                        <div class="education-card"><h3>Bachelor of Medicine and Surgery (MBBS)</h3><p>Liaquat University of Medical and Health Sciences, Pakistan | 2009</p><p>Medical degree, verified by Valvira.</p></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/></svg></span><h2>Credentials</h2></div>
+                    <div class="compact-list" style="margin-top: 0;">
+                        <div class="compact-item"><div class="compact-top"><div><h3>Degrees and Qualifications Verified</h3><p class="organization"><a href="https://valvira.fi/en/" target="_blank" rel="noopener">Valvira</a>, National Supervisory Authority for Welfare and Health, Finland</p></div></div></div>
+                        <div class="compact-item"><div class="compact-top"><div><h3>Registered Member</h3><p class="organization">Pakistan Medical Association</p></div></div></div>
+                        <div class="compact-item"><div class="compact-top"><div><h3>Finnish Language, B-level</h3><p class="organization">Completed; continuing to study Finnish</p></div></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading"><span class="section-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></span><h2>Additional Information</h2></div>
+                <div class="info-grid">
+                    <div class="info-row"><div class="info-label">Languages</div><div class="info-value">English (Fluent), Finnish (B-level, completed), Urdu/Hindi (Native)</div></div>
+                    <div class="info-row"><div class="info-label">International</div><div class="info-value">Has worked in Pakistan and Finland and lived in Germany and Austria. Living in Helsinki since 2022 and committed to integrating into Finnish society.</div></div>
+                    <div class="info-row"><div class="info-label">Availability</div><div class="info-value">Open to part-time or full-time roles in healthcare, administration and patient support, elderly care, and education settings.</div></div>
+                    <div class="info-row"><div class="info-label">References</div><div class="info-value">Available on request from chief physicians at the New Children's Hospital and Suursuo Hospital, Helsinki.</div></div>
+                </div>
+            </section>
+            <p class="footer-note">Medical Doctor (MBBS) and Radiodiagnostics Professional | Healthcare Administration and Support, based in Helsinki, Finland.</p>
+        </main>
+    </article>
+</body>
+</html>
